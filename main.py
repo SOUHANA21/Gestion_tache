@@ -5,7 +5,7 @@ taches = []
 
 while True:
     print("\n=== GESTION DES TÂCHES ===")
-    print("1 - Ajouter une tâche")
+    print("1 - Ajouter une tâche " )
     print("2 - Afficher les tâches")
     print("3 - Rechercher une tâche")
     print("4 - Modifier une tâche")
