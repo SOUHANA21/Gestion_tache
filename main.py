@@ -1,4 +1,3 @@
-
 # Application Python de gestion des tâches
 
 taches = []
